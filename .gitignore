@@ -1,0 +1,11 @@
+# Datos que no queremos subir a GitHub
+data/
+
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Archivos temporales
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

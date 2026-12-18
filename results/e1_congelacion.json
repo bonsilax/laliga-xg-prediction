@@ -1,0 +1,89 @@
+{
+  "conjunto": "A",
+  "n_variables": 19,
+  "train": 1126,
+  "validacion": 379,
+  "test": 379,
+  "xi": 0.0018,
+  "semilla_rf": 42,
+  "metrica_principal": "log-loss multiclase",
+  "conversion": "Poisson independiente",
+  "reentrenamiento_final": "train + validacion",
+  "rf_base": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": 1.0
+  },
+  "configuraciones": {
+    "AG_G": {
+      "semilla_busqueda": 2026,
+      "log_loss_validacion": 0.9508921668919742,
+      "hiperparametros": {
+        "n_estimators": 60,
+        "max_depth": 3,
+        "min_samples_leaf": 3,
+        "max_features": 0.99
+      }
+    },
+    "AG_X": {
+      "semilla_busqueda": 42,
+      "log_loss_validacion": 0.9613113201145157,
+      "hiperparametros": {
+        "n_estimators": 65,
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "max_features": 0.97
+      }
+    },
+    "PSO_G": {
+      "semilla_busqueda": 2026,
+      "log_loss_validacion": 0.9528088321923028,
+      "hiperparametros": {
+        "n_estimators": 140,
+        "max_depth": 3,
+        "min_samples_leaf": 2,
+        "max_features": 0.82
+      }
+    },
+    "PSO_X": {
+      "semilla_busqueda": 2026,
+      "log_loss_validacion": 0.961533777924522,
+      "hiperparametros": {
+        "n_estimators": 181,
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "max_features": 0.91
+      }
+    },
+    "Random Search_G": {
+      "semilla_busqueda": 42,
+      "log_loss_validacion": 0.9528682805013072,
+      "hiperparametros": {
+        "n_estimators": 118,
+        "max_depth": 4,
+        "min_samples_leaf": 2,
+        "max_features": 0.97
+      }
+    },
+    "Random Search_X": {
+      "semilla_busqueda": 123,
+      "log_loss_validacion": 0.9625516027937993,
+      "hiperparametros": {
+        "n_estimators": 123,
+        "max_depth": 3,
+        "min_samples_leaf": 6,
+        "max_features": 0.74
+      }
+    }
+  },
+  "versiones": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "sha256_trainval": "62120c586e3311047dff4694b4d88efa88de354fc47115f3bc0b73effdfe8978",
+  "sha256_test_entradas": "cc0b23ac9db3d7f56c0f6c5eba32d3b9b0385e14fd655f3bb6ccb0fbed3f501a"
+}
